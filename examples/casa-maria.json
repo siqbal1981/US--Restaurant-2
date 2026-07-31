@@ -1,0 +1,106 @@
+{
+  "slug": "casa-maria",
+  "name": "Casa Maria Tacos",
+  "twilioNumber": "+15555550200",
+  "taxRateBps": 800,
+  "timezone": "America/Chicago",
+  "openHour": 10,
+  "closeHour": 21,
+  "fallbackSmsNumber": "+15555550299",
+  "greeting": "Gracias for calling Casa Maria! What can I get for you?",
+  "upsellRule": "Offer chips and guacamole or a horchata, once per call, never repeat if declined.",
+  "menu": [
+    {
+      "name": "Carne Asada Taco",
+      "category": "Tacos",
+      "basePriceCents": 349,
+      "modifiers": [
+        { "group": "topping", "name": "Onions & Cilantro", "priceDeltaCents": 0 },
+        { "group": "topping", "name": "Extra Salsa", "priceDeltaCents": 50 },
+        { "group": "topping", "name": "Guacamole", "priceDeltaCents": 100 }
+      ]
+    },
+    {
+      "name": "Al Pastor Taco",
+      "category": "Tacos",
+      "basePriceCents": 349,
+      "modifiers": [
+        { "group": "topping", "name": "Onions & Cilantro", "priceDeltaCents": 0 },
+        { "group": "topping", "name": "Extra Salsa", "priceDeltaCents": 50 },
+        { "group": "topping", "name": "Guacamole", "priceDeltaCents": 100 }
+      ]
+    },
+    {
+      "name": "Chicken Tinga Taco",
+      "category": "Tacos",
+      "basePriceCents": 329,
+      "modifiers": [
+        { "group": "topping", "name": "Onions & Cilantro", "priceDeltaCents": 0 },
+        { "group": "topping", "name": "Extra Salsa", "priceDeltaCents": 50 },
+        { "group": "topping", "name": "Guacamole", "priceDeltaCents": 100 }
+      ]
+    },
+    {
+      "name": "Fish Taco",
+      "category": "Tacos",
+      "basePriceCents": 399,
+      "modifiers": [
+        { "group": "topping", "name": "Cabbage Slaw", "priceDeltaCents": 0 },
+        { "group": "topping", "name": "Extra Salsa", "priceDeltaCents": 50 },
+        { "group": "topping", "name": "Guacamole", "priceDeltaCents": 100 }
+      ]
+    },
+    {
+      "name": "Veggie Taco",
+      "category": "Tacos",
+      "basePriceCents": 299,
+      "modifiers": [
+        { "group": "topping", "name": "Onions & Cilantro", "priceDeltaCents": 0 },
+        { "group": "topping", "name": "Extra Salsa", "priceDeltaCents": 50 },
+        { "group": "topping", "name": "Guacamole", "priceDeltaCents": 100 }
+      ]
+    },
+    {
+      "name": "Burrito",
+      "category": "Burritos",
+      "basePriceCents": 899,
+      "modifiers": [
+        { "group": "protein", "name": "Carne Asada", "priceDeltaCents": 0 },
+        { "group": "protein", "name": "Chicken", "priceDeltaCents": 0 },
+        { "group": "protein", "name": "Veggie", "priceDeltaCents": 0 },
+        { "group": "topping", "name": "Extra Guacamole", "priceDeltaCents": 150 }
+      ]
+    },
+    {
+      "name": "Quesadilla",
+      "category": "Burritos",
+      "basePriceCents": 699,
+      "modifiers": [
+        { "group": "option", "name": "Add Chicken", "priceDeltaCents": 200 },
+        { "group": "option", "name": "Add Steak", "priceDeltaCents": 250 }
+      ]
+    },
+    {
+      "name": "Chips and Guacamole",
+      "category": "Sides",
+      "basePriceCents": 499,
+      "modifiers": []
+    },
+    {
+      "name": "Horchata",
+      "category": "Drinks",
+      "basePriceCents": 299,
+      "modifiers": []
+    },
+    {
+      "name": "Jarritos Soda",
+      "category": "Drinks",
+      "basePriceCents": 249,
+      "modifiers": [
+        { "group": "option", "name": "Mandarin", "priceDeltaCents": 0 },
+        { "group": "option", "name": "Tamarindo", "priceDeltaCents": 0 },
+        { "group": "option", "name": "Lime", "priceDeltaCents": 0 }
+      ]
+    }
+  ]
+}
