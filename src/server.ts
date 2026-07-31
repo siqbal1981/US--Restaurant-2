@@ -36,6 +36,10 @@ async function checkDb(): Promise<boolean> {
   }
 }
 
+fastify.get("/", async () => {
+  return { message: "Restaurant AI is running" };
+});
+
 fastify.get("/health", async () => {
   const [db, redis] = await Promise.all([checkDb(), pingRedis()]);
   return { ok: db && redis, db, redis };
